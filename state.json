@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "notified": {},
   "cache": {
     "660271": {
@@ -12,19 +12,19 @@
       "season_pitching": "防御率1.79 8勝2敗 奪三振95",
       "mlb_url": "https://www.mlb.com/player/shohei-ohtani-660271",
       "savant_url": "https://baseballsavant.mlb.com/savant-player/660271",
-      "updated_at": "2026/12/01 23:38"
+      "updated_at": "2026/12/02 21:53"
     },
     "673548": {
       "name_ja": "鈴木誠也",
       "name_en": "Seiya Suzuki",
-      "team": "Chicago Cubs",
+      "team": "San Diego Padres",
       "today_games": [],
       "recent_game": null,
       "season_hitting": "打率.270 本塁打26 打点86 OPS .841",
       "season_pitching": null,
       "mlb_url": "https://www.mlb.com/player/seiya-suzuki-673548",
       "savant_url": "https://baseballsavant.mlb.com/savant-player/673548",
-      "updated_at": "2026/12/01 23:38"
+      "updated_at": "2026/12/02 21:53"
     },
     "672960": {
       "name_ja": "岡本和真",
@@ -36,7 +36,7 @@
       "season_pitching": null,
       "mlb_url": "https://www.mlb.com/player/kazuma-okamoto-672960",
       "savant_url": "https://baseballsavant.mlb.com/savant-player/672960",
-      "updated_at": "2026/12/01 23:38"
+      "updated_at": "2026/12/02 21:53"
     },
     "808959": {
       "name_ja": "村上宗隆",
@@ -48,7 +48,7 @@
       "season_pitching": null,
       "mlb_url": "https://www.mlb.com/player/munetaka-murakami-808959",
       "savant_url": "https://baseballsavant.mlb.com/savant-player/808959",
-      "updated_at": "2026/12/01 23:38"
+      "updated_at": "2026/12/02 21:53"
     },
     "545361": {
       "name_ja": "マイク・トラウト",
@@ -60,19 +60,19 @@
       "season_pitching": null,
       "mlb_url": "https://www.mlb.com/player/mike-trout-545361",
       "savant_url": "https://baseballsavant.mlb.com/savant-player/545361",
-      "updated_at": "2026/12/01 23:38"
+      "updated_at": "2026/12/02 21:53"
     },
     "665487": {
       "name_ja": "フェルナンド・タティスJr.",
       "name_en": "Fernando Tatis Jr.",
-      "team": "San Diego Padres",
+      "team": "Estrellas Orientales",
       "today_games": [],
       "recent_game": null,
       "season_hitting": "打率.289 本塁打25 打点83 OPS .828",
       "season_pitching": null,
       "mlb_url": "https://www.mlb.com/player/fernando-tatis-jr-665487",
       "savant_url": "https://baseballsavant.mlb.com/savant-player/665487",
-      "updated_at": "2026/12/01 23:38"
+      "updated_at": "2026/12/02 21:53"
     },
     "807799": {
       "name_ja": "吉田正尚",
@@ -84,7 +84,7 @@
       "season_pitching": null,
       "mlb_url": "https://www.mlb.com/player/masataka-yoshida-807799",
       "savant_url": "https://baseballsavant.mlb.com/savant-player/807799",
-      "updated_at": "2026/12/01 23:39"
+      "updated_at": "2026/12/02 21:53"
     }
   }
 }
